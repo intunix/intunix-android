@@ -39,7 +39,7 @@ Call `init` once, in your `Application`:
 class App : Application() {
     override fun onCreate() {
         super.onCreate()
-        Intunix.init(this, "ck_your_client_key", IntunixOptions(registerAll = true))
+        Intunix.init(this, "int_pk_xxx", IntunixOptions(registerAll = true))
     }
 }
 ```
